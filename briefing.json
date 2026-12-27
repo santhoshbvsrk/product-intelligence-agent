@@ -1,78 +1,6 @@
 {
-  "updated": "2026-12-27T06:07:10.968896+00:00",
+  "updated": "2026-12-27T06:13:05.730255+00:00",
   "topics": [
-    {
-      "title": "Upcoming Jeep Cars In India: What To Expect? - Gaadiwaadi.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DbnpvUFhYLVpLX3F1VFRVbmRwYU8xdTNZOEFETVprN2N0eXpFQ0RtN1pxWFBtQXNMVjI3QW1lcWRic3RWTE5lT093ZTEyLXg0MXpCc2otNHVwY0hJbjZYNXJtelFSUzhNSE9Bay0yb2lXOEs40gF0QVVfeXFMTUNuem9QWFgtWktfcXVUVFVuZHBhTzF1M1k4QURNWms3Y3R5ekVDRG03WnFYUG1Bc0xWMjdBbWVxZGJzdFZMTmVPT3dlMTIteDQxekJzai00dXBjSEluNlg1cm16UVJTOE1IT0FrLTJvaVc4Szg?oc=5",
-      "source": "Gaadiwaadi.com",
-      "published": "2026-12-27T05:31:48+00:00",
-      "gist": "Upcoming Jeep Cars In India: What To Expect? Gaadiwaadi.com",
-      "guide": {
-        "concept": "Product practice",
-        "explanation": "Product work connects customer needs, business goals and evidence. Review the linked source for its specific claims.",
-        "example": "A booking app receives complaints about confusing dates. The PM observes users, tests a clearer calendar and measures booking completion.",
-        "steps": [
-          "Identify the problem",
-          "Test a small change",
-          "Measure and adjust"
-        ],
-        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
-      }
-    },
-    {
-      "title": "iPhone 20 Pro leak hints at Apple\u2019s biggest design shift in years - B\u00e1o VietNamNet",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEVWT3FtUU1OTDhLVF9ESFJoZVM0RWNCaUF5R1cxX1IyNGQ3VlYxLXllWUVuX3hqTUJPRmhXelpzUnU2RUl4WHBURlVwQnFOeTh0NVpPVTVkc3Q5NFpfVmpGQkQ2Z0VEdWl3c3pkZmJoU1Yxd1ByajB6b2R2ZVd4VHUwZHZMQnlfQnhTcHA4a1FBMFBYdHI4eDhuQl9JeDU0X0JrWHlB?oc=5",
-      "source": "B\u00e1o VietNamNet",
-      "published": "2026-12-27T01:46:00+00:00",
-      "gist": "iPhone 20 Pro leak hints at Apple\u2019s biggest design shift in years B\u00e1o VietNamNet",
-      "guide": {
-        "concept": "Product practice",
-        "explanation": "Product work connects customer needs, business goals and evidence. Review the linked source for its specific claims.",
-        "example": "A booking app receives complaints about confusing dates. The PM observes users, tests a clearer calendar and measures booking completion.",
-        "steps": [
-          "Identify the problem",
-          "Test a small change",
-          "Measure and adjust"
-        ],
-        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
-      }
-    },
-    {
-      "title": "Volkswagen Group Has 20 New Models Coming In 2026. Here's All Of Them - Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmhLSHphYktKdC1mTzVWSXFWU3Q5OElqdmFscFEwaXFrVzE5aEQwbU1ROEYyWGxwT0ZvN0Z1QVo2NXNKTm9Pb0RzdlJSTXFVdnZhbk12cElqUGxJWVFFTnRuQ0NxNzhUdWpkOEFnTGc1NTJvLTU0Vkp4alI2WXd4SjlmZFZMNzdqd1E?oc=5",
-      "source": "Motor1.com",
-      "published": "2026-12-26T19:38:32+00:00",
-      "gist": "Volkswagen Group Has 20 New Models Coming In 2026. Here's All Of Them Motor1.com",
-      "guide": {
-        "concept": "Product practice",
-        "explanation": "Product work connects customer needs, business goals and evidence. Review the linked source for its specific claims.",
-        "example": "A booking app receives complaints about confusing dates. The PM observes users, tests a clearer calendar and measures booking completion.",
-        "steps": [
-          "Identify the problem",
-          "Test a small change",
-          "Measure and adjust"
-        ],
-        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
-      }
-    },
-    {
-      "title": "Yale management professor: American companies must protect \u2018open-weight\u2019 AI from regulatory capture - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnlPV3diX1VlV3hFbmRPT0NiSkdoZk5hR3NqRjh5eWwzSUoxS2g3Q1JpS3dXMFgyRUZuc1FQd1N5NEJ2YmNGRjlSX25TM1YtQkFyT180dEo5a25ZYXU2cWtaQzBRV0JtTHk4MDNpaE5zMEpOOG5UZURrSUhHZjRPcVoxYVV6SnhsUnV4aTRTVGg?oc=5",
-      "source": "Fortune",
-      "published": "2026-12-26T13:00:00+00:00",
-      "gist": "Yale management professor: American companies must protect \u2018open-weight\u2019 AI from regulatory capture Fortune",
-      "guide": {
-        "concept": "AI product management",
-        "explanation": "An AI product needs a clear user problem, representative evaluation examples and a way to handle errors.",
-        "example": "A support tool summarizes tickets. A PM compares summaries with original tickets, tracks factual errors and lets staff correct them.",
-        "steps": [
-          "Define the user problem",
-          "Evaluate representative examples",
-          "Monitor quality in use"
-        ],
-        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
-      }
-    },
     {
       "title": "AI Shopping Traffic Surges, Forcing Brands to Rethink Product Discovery - Small Business Trends",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdFNxNWlVNFJoeDJEdEhsemZzY1RoZjZ4aHFwZ3E5TlB0RjA1LUdLWkZ1eTFuYnlYVWFfdy1ycnFDT0lLM1FiX3FfblZnU0t3NFI1bUZuUndsSTlPZnB3MUJNX0NIY2VnQWZwQV90RlNuT2pGYk1EZFdSUzlIcmtoOFpPMmdMTmtqc0FkTnFVay1PNHB2VFVrcFN4dFRVMXM?oc=5",
@@ -92,47 +20,11 @@
       }
     },
     {
-      "title": "Viral Vue Promo Code SAVE85 \u2013 Claim 10% OFF Your Subscription - Steady",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTDNCTzhrQWFib1hBV3dTLWJiOEZoelFZYVZsa0ZhdmxlZXZmR29xSktIZjhKLWg4eE9SRGR4dE1jYklUczBJbW9taTloWldzcUtZdl8xdUFhTGMwODE3WFhpMXY5emZKX1RfUS1kdmgxbExSNmNCVWdDeE9KZDZiM3hBMmN0UEZDQ29adUwxOENRVFJ3WEJDVl9JNWtsMWNuZWpWdA?oc=5",
-      "source": "Steady",
-      "published": "2026-12-25T17:08:18+00:00",
-      "gist": "Viral Vue Promo Code SAVE85 \u2013 Claim 10% OFF Your Subscription Steady",
-      "guide": {
-        "concept": "Product practice",
-        "explanation": "Product work connects customer needs, business goals and evidence. Review the linked source for its specific claims.",
-        "example": "A booking app receives complaints about confusing dates. The PM observes users, tests a clearer calendar and measures booking completion.",
-        "steps": [
-          "Identify the problem",
-          "Test a small change",
-          "Measure and adjust"
-        ],
-        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
-      }
-    },
-    {
-      "title": "Viral Vue Promo Code SAVE85 \u2013 Save 10% on Your Next Subscription - Steady",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekRkVVYxTk52TmRZS2dlTzI4d3Y4SndjczNXbFJ0TzQzdXNOZllIeER4TlBXLTFlb0RwVE0zX2c4MXZMdU43Y3JwOEJkSTdJVGVJODN4VzJJdFN1X2RBUjlfZjBUSGdZbi1VUkU2amotbGZhMHo1dnItcXRPNmlVcnNZZ3hiZDhBWGhGbWttU1NKd2VUcW1CNXdpQWVvSWJRekgycA?oc=5",
-      "source": "Steady",
-      "published": "2026-12-25T16:50:17+00:00",
-      "gist": "Viral Vue Promo Code SAVE85 \u2013 Save 10% on Your Next Subscription Steady",
-      "guide": {
-        "concept": "Product practice",
-        "explanation": "Product work connects customer needs, business goals and evidence. Review the linked source for its specific claims.",
-        "example": "A booking app receives complaints about confusing dates. The PM observes users, tests a clearer calendar and measures booking completion.",
-        "steps": [
-          "Identify the problem",
-          "Test a small change",
-          "Measure and adjust"
-        ],
-        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
-      }
-    },
-    {
-      "title": "Advertisers Shift Budgets Toward AI Conversations and Retail Media - MarkHub24",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFVTYUhSRkVGTU1JYnRXWU5XZmV2eHdSQzR1eUhLX2Y4RjRFZ2pfY2ZfY3JBOHF4WHZvZ1NkVVBaVjFnSndqS3JMYXpCUXJFd0pLZDEwSVJDczAtSHl1Nk1PbmVqZ0xMU0FnNGtiTnZYQjdXNm5ONDNtdU05QjJtdl9hV1lyWkZ4RjdWcTBjWGVwb2RpUEtJQ1VITWVRUQ?oc=5",
-      "source": "MarkHub24",
-      "published": "2026-12-25T16:09:56+00:00",
-      "gist": "Advertisers Shift Budgets Toward AI Conversations and Retail Media MarkHub24",
+      "title": "Product Management in the Age of AI - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZUxMN281eC1ITEs3ZnQtUGhHMWNVVzE3SzMwSjZIb0UxemVJZ1RwOHkyZnpsSUlZa1RDSjNyU1F0VjRjc3dhaWNrR1hlQWx1MVJkdjZWT2U0azdfMFpqQktpVzJuX050enByRWxDSmFtakVEZmQ4WmI4OU1iMlNqTTNPZDlKUGU0VkpEZHFwbXRRREtMTjlzeVUwTDR3b09tM3NjM2dIYm5mZUk?oc=5",
+      "source": "Superpower Daily",
+      "published": "2026-12-24T20:36:06+00:00",
+      "gist": "Product Management in the Age of AI Superpower Daily",
       "guide": {
         "concept": "AI product management",
         "explanation": "An AI product needs a clear user problem, representative evaluation examples and a way to handle errors.",
@@ -146,11 +38,11 @@
       }
     },
     {
-      "title": "NIQ Q3: Google Partnership and a New Buyback - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCUDdxMkdzMHQyZ3lnUlBzZ1JQQ1dBY0JVdG84dy1yci1GNHU1QkJZbFIzX3NHSE1jTXVjc2pJa2ZaQlJSSy1PZE1PYlNNRHpYQ3pjRjZEblQ4aWZFZjZOVWFoQXlSb2p2NDNhYUJaOWFPNjY3TWItQnJMU2tMZw?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-25T14:42:00+00:00",
-      "gist": "NIQ Q3: Google Partnership and a New Buyback Nasdaq",
+      "title": "Albaugh Seed Treatment Team Appoints Ed Driskill as Safehouse\u2122 Seed Technology Product Manager, Welcomes Ken Keithley - Global Agriculture",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQXFGakl5X0E2OExVZHREd2FzNTVxZVZlaTZNaE9ERVpCbUc3dy1YUXhRemNSYzlEQjNwVVd1X0VpWU5RM3VRNEE1VXp2SkVEbXNhbDR3RXFyeTJsY1BfN0hPczJ5ZXRQdUdJaHRZbzIwRHgzVmhwU3N1QWkta1ZtOXFWRnVHdUQyRU9DdzRsNUo1eGhNaGh0WVYyYW5jcmtzcTRVSkk4SlZ5UTJOdkxuWWpTVnZRTkxuNFgtVW5NaVBBVnhyLWVtdWs2cmpQWVVwQWd4djNxTWVBNE1iend0UlhneWszVHBYRDlDbzRQUURHU1lkR3RORjZ2SQ?oc=5",
+      "source": "Global Agriculture",
+      "published": "2026-12-24T11:03:31+00:00",
+      "gist": "Albaugh Seed Treatment Team Appoints Ed Driskill as Safehouse\u2122 Seed Technology Product Manager, Welcomes Ken Keithley Global Agriculture",
       "guide": {
         "concept": "Product practice",
         "explanation": "Product work connects customer needs, business goals and evidence. Review the linked source for its specific claims.",
@@ -164,11 +56,65 @@
       }
     },
     {
-      "title": "BakingTECH speakers to discuss AI, food safety and more - Commercial Baking",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlpudHdPVU1DMFBfS29vNERnaUowZm1NZEU2czFOa0stX0hraWt3bHFRY0hMbmgyX2t1X0RZejkwRnZYZEh4TlRWa2Q3UVRaT1VtMFpaX1Fma1VUUjM0dDFVdkloZFJjMC16ZWZ0S3N0MlppN2FqakRmRDlSa3lnY3Zoa2VkSWNodXR1Zg?oc=5",
-      "source": "Commercial Baking",
-      "published": "2026-12-25T14:07:23+00:00",
-      "gist": "BakingTECH speakers to discuss AI, food safety and more Commercial Baking",
+      "title": "Strengthened PR and Product Manager Collaboration: Key for Chinese Enterprises' Global Expansion Success - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HdUZTdVhfTkZFQWxMVmc0UGJndTdDbDlwSFhYdGdSLVRqYXNnTXMzbUdNclRPLVhMZ1ZYWVJrazJrVnJrc1dWQTJLZXcxLTg2MHUw?oc=5",
+      "source": "36Kr",
+      "published": "2026-12-24T10:52:41+00:00",
+      "gist": "Strengthened PR and Product Manager Collaboration: Key for Chinese Enterprises' Global Expansion Success 36Kr",
+      "guide": {
+        "concept": "Product practice",
+        "explanation": "Product work connects customer needs, business goals and evidence. Review the linked source for its specific claims.",
+        "example": "A booking app receives complaints about confusing dates. The PM observes users, tests a clearer calendar and measures booking completion.",
+        "steps": [
+          "Identify the problem",
+          "Test a small change",
+          "Measure and adjust"
+        ],
+        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
+      }
+    },
+    {
+      "title": "Avalara Taps Intuit Executive Itai Jeczmien to Lead Global Product Strategy - https://www.thekeyexecutives.com/",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWZJbmtMSVZ3Um1KRGhQckc4anUzdm5WNF9jbUh4RHRaX1d0U09ua1VOby0xMHM3RUpkNzJuTWZPWWFYVjZFajN6azNWZ0dGRUQ2OFRkUFZGWGJjV2NBMTZhQ1h2SmRRT3prNmgyMUo3QnhKbEU1N1o2a3dvU2JEa1A4Um90STFqdW80Q0ZscUxFMkVVSHhocUxpYXN5c2RJQVZmYXMySnRVTzBtakVzWWlYNFRzV3hmSS1GTw?oc=5",
+      "source": "https://www.thekeyexecutives.com/",
+      "published": "2026-12-24T08:00:25+00:00",
+      "gist": "Avalara Taps Intuit Executive Itai Jeczmien to Lead Global Product Strategy https://www.thekeyexecutives.com/",
+      "guide": {
+        "concept": "Product strategy",
+        "explanation": "A product strategy connects a target customer, their problem and a differentiated approach to measurable outcomes.",
+        "example": "A subscription app targets new users who struggle with setup. The team tests a shorter onboarding flow and measures activation.",
+        "steps": [
+          "Choose a customer segment",
+          "Define an outcome and approach",
+          "Review evidence and adapt"
+        ],
+        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
+      }
+    },
+    {
+      "title": "Form 4 Snowflake Inc: Christian Kleinerman (EVP, Product Management) For: 21 December - Investing.com Canada",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0lqZ1MybGphYWZYVjJ4U0FNaDg0UXJCVXFGaExUaWdmeEVNcEVrNmZXbnZJWkNBZi00RHBuaHFEanB1UkpqZHR0Y09SczZSVEpzeDN3VWU4enZvSU1xcTMtRXNSc1R3RGM5b0NyTXVEbUtGX3JrVHI1a3htZ1h1R0J1TWpjdHJjTDZfRXMtM25HQmItemFFOXQ5TF96Q2JhcnJrUUU3TE5xOUNYb3I2UnRZanVkenFsZjdXdXg2akVveWRzMldNcjVVNHVjWV9oTlgyNWc1SQ?oc=5",
+      "source": "Investing.com Canada",
+      "published": "2026-12-23T23:24:03+00:00",
+      "gist": "Form 4 Snowflake Inc: Christian Kleinerman (EVP, Product Management) For: 21 December Investing.com Canada",
+      "guide": {
+        "concept": "Product practice",
+        "explanation": "Product work connects customer needs, business goals and evidence. Review the linked source for its specific claims.",
+        "example": "A booking app receives complaints about confusing dates. The PM observes users, tests a clearer calendar and measures booking completion.",
+        "steps": [
+          "Identify the problem",
+          "Test a small change",
+          "Measure and adjust"
+        ],
+        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
+      }
+    },
+    {
+      "title": "CobbleStone Software Unveils 2027 Product Roadmap Featuring Agentic AI, Seamless Source-to-Contract Experience, Expanded Integrations, & More - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNSXAtNUMtaUZ4VGtCclJqaHNoTHRPNEo1eUQ5M0lyS3FaNVc1VjBpaFZUY25RbF9ieHQtTGg5S0s3OFhobTdwcU96VGQ3RWRIN1Zwem1DSG5IQWNCMVBoTFdRSFloUDRmdXliNXo1eEVITXBIUGpjWnYyNF8wZG9LYUxQdHBTd2tpMFYzZnRrb0dZTjVZaGRvY2VZNVFqcmoybF83LS1yZ1FxNXJ5R0pqX3pKcno5ZW1WQUc2dm1BNENFUXVlWEp1MFN2ZkYzMHRlc1pua0pTU3RkWTc2WlpWX0JkYTg5Szc4RVlISXJlTkhsNy1wSnRtMTQtTG5QbVAzcE1BaEk0aGVaMGNrSVp6bHdPQ0xGR1I4bXVfNDZB?oc=5",
+      "source": "PR Newswire",
+      "published": "2026-12-22T14:15:00+00:00",
+      "gist": "CobbleStone Software Unveils 2027 Product Roadmap Featuring Agentic AI, Seamless Source-to-Contract Experience, Expanded Integrations, & More PR Newswire",
       "guide": {
         "concept": "AI product management",
         "explanation": "An AI product needs a clear user problem, representative evaluation examples and a way to handle errors.",
@@ -177,6 +123,60 @@
           "Define the user problem",
           "Evaluate representative examples",
           "Monitor quality in use"
+        ],
+        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
+      }
+    },
+    {
+      "title": "From specs to judgment: How AI is rewriting the product manager role - TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYTc3aUZXNldoa3dIbTd2bFk0ZVE1RDRJVnJBLXp3S1ZFSF9lUnBhVy1qMk4zVnlZcklHYXJxLUpxRHdMQWU1M3JRdFNCQnZfWDlndW1IbXpES0tlZ2hOYjV2MVZxbUhFOEFmX25vV3hmUVpaTFY4dXF0aG5NRFV4RXhUYzNJdnFWR3o1UTZuRElNcFNHMVlyQk91X0FtV3ZSWEhKQUJYZW5yMjg?oc=5",
+      "source": "TechTarget",
+      "published": "2026-12-21T22:37:07+00:00",
+      "gist": "From specs to judgment: How AI is rewriting the product manager role TechTarget",
+      "guide": {
+        "concept": "AI product management",
+        "explanation": "An AI product needs a clear user problem, representative evaluation examples and a way to handle errors.",
+        "example": "A support tool summarizes tickets. A PM compares summaries with original tickets, tracks factual errors and lets staff correct them.",
+        "steps": [
+          "Define the user problem",
+          "Evaluate representative examples",
+          "Monitor quality in use"
+        ],
+        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
+      }
+    },
+    {
+      "title": "Paciolan Hires Former Ticketmaster VP Alanna Kitaeff to Lead Product Strategy - TicketNews",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdmEwajllNXdQVC1URlJESTBPeHUtcExuaTdQYXVRc3ZpUzVEVVNPcXVELXBPUE5jVWpUWkVoU0ttU01ibUMzcGdKWktQV2kyM2hKbW53d3FBZTFDUFc5bVpmV29zY0pjc04zcDJQS1JUN2R1OVJOUzNTZXd4RnppNVd3?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-21T17:54:39+00:00",
+      "gist": "Paciolan Hires Former Ticketmaster VP Alanna Kitaeff to Lead Product Strategy TicketNews",
+      "guide": {
+        "concept": "Product strategy",
+        "explanation": "A product strategy connects a target customer, their problem and a differentiated approach to measurable outcomes.",
+        "example": "A subscription app targets new users who struggle with setup. The team tests a shorter onboarding flow and measures activation.",
+        "steps": [
+          "Choose a customer segment",
+          "Define an outcome and approach",
+          "Review evidence and adapt"
+        ],
+        "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
+      }
+    },
+    {
+      "title": "Jin Medical International (NASDAQ:ZJYL) Refines Rehabilitation Product Strategy as Gross Margins Improve - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObi1rc1VPZjVDdnFRcXNaV1loZmdFUGdMeWU1UjR5Rm9HdERLTDZMOUVOVkRYYXg2eVcwczVzS0d4aFJhSm0tbTRpeXJDY21JdkZDY1RHV01LWEpqS1ZjZENsZDB0djBrWS1ULVBpdmJMaWxjUzFsWWpaUmt4M2UxOGNuUnFrcHZyY2dCeTRqeEpoaGd6Z2VfcmdDQjM4LVRsUmVNY3Q3OWVqU1NfNTdpcndzcEVXYVhadTdRWVExVzlvZUtxRHYyN1NMZGpWbUFidFo2RHlKYw?oc=5",
+      "source": "Kalkine",
+      "published": "2026-12-21T08:48:00+00:00",
+      "gist": "Jin Medical International (NASDAQ:ZJYL) Refines Rehabilitation Product Strategy as Gross Margins Improve Kalkine",
+      "guide": {
+        "concept": "Product strategy",
+        "explanation": "A product strategy connects a target customer, their problem and a differentiated approach to measurable outcomes.",
+        "example": "A subscription app targets new users who struggle with setup. The team tests a shorter onboarding flow and measures activation.",
+        "steps": [
+          "Choose a customer segment",
+          "Define an outcome and approach",
+          "Review evidence and adapt"
         ],
         "exercise": "Pick a product you use. Identify one customer problem, a testable assumption and a metric that would show improvement."
       }

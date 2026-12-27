@@ -3,10 +3,12 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const data=window.BRIEFING||{topics:[]};
 let saved=new Set(),done=new Set(),archive={},selected=-1,mode='all',timer;
 try{saved=new Set(JSON.parse(localStorage.getItem('pi-saved')||'[]'));done=new Set(JSON.parse(localStorage.getItem('pi-done')||'[]'));archive=JSON.parse(localStorage.getItem('pi-archive')||'{}')}catch(e){}
+const latestCount=data.topics.length;
+for(const url of saved){if(archive[url]&&!data.topics.some(t=>t.url===url))data.topics.push(archive[url])}
 function persist(){try{localStorage.setItem('pi-saved',JSON.stringify([...saved]));localStorage.setItem('pi-done',JSON.stringify([...done]));localStorage.setItem('pi-archive',JSON.stringify(archive))}catch(e){}}
 function all(m){mode=m;render()}
 function render(){
- let list=data.topics.map((t,i)=>({t,i})).filter(({t})=>mode==='all'||saved.has(t.url));
+ let list=data.topics.map((t,i)=>({t,i})).filter(({t,i})=>mode==='all'?i<latestCount:saved.has(t.url));
  if(mode==='saved') for(const url of saved){if(!data.topics.some(t=>t.url===url))list.push({t:archive[url]||{title:url,url,source:'Earlier briefing'},i:-1})}
  el('topics').innerHTML=list.length?list.map(({t,i})=>'<button class="topic '+(selected===i&&i>=0?'active':'')+'" '+(i>=0?'onclick="openTopic('+i+')"':'disabled')+'><small>'+esc(t.source)+' · '+esc(t.published?new Date(t.published).toLocaleDateString():'')+(done.has(t.url)?' · Read':'')+'</small><strong>'+esc(t.title)+'</strong><span>'+esc(t.gist||'Saved source link')+'</span></button>'+(i<0?'<a href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer">Open source</a>':'')).join(''):'<p>No saved topics yet.</p>';
 }

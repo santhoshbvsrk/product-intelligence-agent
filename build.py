@@ -7,7 +7,8 @@ from html.parser import HTMLParser
 
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'_site'
-QUERIES=['product management product discovery','product owner agile backlog','product strategy roadmap','AI product management']
+QUERIES=['"product management"','"product manager"','"product owner"','"product discovery"','"product strategy"','"product roadmap"']
+PHRASES=['product management','product manager','product owner','product discovery','product strategy','product roadmap','product ownership','product managers','product owners']
 
 class Text(HTMLParser):
     def __init__(self): super().__init__(); self.parts=[]
@@ -64,6 +65,9 @@ def collect():
             for item in ET.fromstring(data).findall('.//item')[:20]:
                 title=plain(item.findtext('title')); link=item.findtext('link') or ''
                 if not title or not link.startswith('https://'): continue
+                headline=title.lower().rsplit(' - ',1)[0]
+                if not any(term in headline for term in PHRASES): continue
+                if any(term in headline for term in ['promo code','discount code','coupon','hiring now','form 4','gross margins','appoints',' hires ',' taps ','buyback']): continue
                 source=plain(item.findtext('source')) or 'News'
                 try: date=parsedate_to_datetime(item.findtext('pubDate')).astimezone(timezone.utc).isoformat()
                 except Exception: date=''
