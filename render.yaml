@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: product-intelligence
+    runtime: python
+    plan: starter
+    buildCommand: python3 -m py_compile app.py
+    startCommand: python3 app.py
+    healthCheckPath: /health
+    envVars:
+      - key: HOSTED_MODE
+        value: "1"
+      - key: DATA_DIR
+        value: /var/data
+      - key: PYTHON_VERSION
+        value: "3.12.10"
+    disk:
+      name: product-library
+      mountPath: /var/data
+      sizeGB: 1
